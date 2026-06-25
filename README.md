@@ -1,4 +1,4 @@
-# R-code-for-clustering-analysis-of-high-cost-patients-in-England
+# R codes for clustering analysis of high-cost patients in England
 
 This repository contains R code used to support the clustering analysis for the study:
 
